@@ -62,5 +62,10 @@ I try to use image to 3D, but the result is not good enough.
     <img src="Output/Image-to-3d/2.gif" alt="Image 2" style="width: 200px; height: 260px; object-fit: cover;"/>
 </div>
 
+ ## Museum
+ ![museum](Image/museum.png)
+ In the museum, visitors can draw plants on an interactive installation, which generates paintings of potted plants. Additionally, with the help of holographic projection, the generated plants can be projected onto the artifacts.
+Through this project, I aim to bridge the gap between historical artifacts and modern audiences, encouraging a deeper connection with the traditions and lifestyles of the ancients.
+
  ## Introduction Video
 https://drive.google.com/file/d/1-aLT1UM2Dz7DlStVa4NtQGdI7lIeMVA1/view?usp=sharing
