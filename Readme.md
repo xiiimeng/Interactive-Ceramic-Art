@@ -58,6 +58,8 @@ I try to use image to 3D, but the result is not good enough.
 <div style="display: flex; justify-content: space-between;">
     <img src="Output/Image-to-3d/1.png" alt="Image 1" style="width: 200px; height: 250px; object-fit: cover;"/>
     <img src="Output/Image-to-3d/1.gif" alt="Image 2" style="width: 200px; height: 250px; object-fit: cover;"/>
+    <img src="Output/Image-to-3d/2.png" alt="Image 1" style="width: 200px; height: 250px; object-fit: cover;"/>
+    <img src="Output/Image-to-3d/2.gif" alt="Image 2" style="width: 200px; height: 250px; object-fit: cover;"/>
 </div>
 
  ## Introduction Video
