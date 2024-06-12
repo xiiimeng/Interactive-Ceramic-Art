@@ -53,4 +53,12 @@ Running `webui.sh` in the `03_stable-diffusion-webui` document, the website will
 - Dimensions: `1942 x 748`
 - Interlaced: `Yes`
 
- 
+### 04_shap_e
+I try to use image to 3D, but the result is not good enough.
+<div style="display: flex; justify-content: space-between;">
+    <img src="Output/Image-to-3d/1.png" alt="Image 1" style="width: 45%;"/>
+    <img src="Output/Image-to-3d/1.gif" alt="Image 2" style="width: 45%;"/>
+</div>
+
+ ## Introduction Video
+https://drive.google.com/file/d/1-aLT1UM2Dz7DlStVa4NtQGdI7lIeMVA1/view?usp=sharing
